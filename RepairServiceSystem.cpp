@@ -15,7 +15,7 @@ using namespace std;
 
 const int MAX = 15;  
 const char *STATUS[8] = {"Received", "Diagnosed", "Awaiting Approval", "In Repair",
-                         "Testing", "Ready", "Delivered", "Cancelled"}
+                         "Testing", "Ready", "Delivered", "Cancelled"};
 double sumRec(const double *a, int n);
 
 string readLine(const string &msg) {
